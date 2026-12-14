@@ -1,4 +1,14 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+package com.example.vslauncher
+
+import android.graphics.drawable.Drawable
+import java.io.File
+
+data class ApkItem(
+    val file: File,
+    val name: String,
+    val packageName: String,
+    val icon: Drawable
+)<manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
     <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
